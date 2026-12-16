@@ -17,6 +17,7 @@ MSc Data Science, University of Glasgow (degree January 2027) · previously soft
 
 | Project | What it shows |
 |---|---|
+| [rag-eval-lab](https://github.com/Dgupta3321/rag-eval-lab) | RAG claim verification on SciFact with local LLMs; BM25/BGE/hybrid reproduced exactly, significance-tested (hybrid gain p = 0.92); LLM-judge validation in progress |
 | [stocknet-prediction](https://github.com/Dgupta3321/stocknet-prediction) | BiLSTM/GRU + temporal attention on StockNet; strict chronological split, MCC instead of accuracy because the do-nothing baseline wins on F1 |
 
 ### Tools
